@@ -1,0 +1,26 @@
+INSERT INTO test.product_table (price, quantity, sku, title_x)
+VALUES
+(12.4, 4, 'parle734', 'Parle Biscuit'),
+(14.4, 4, 'pepsi123', 'Pepsi'),
+(16.4, 3, 'pepsi156', 'Mazza'),
+(3465.4, 3, 'coke896', 'Coke'),
+(24.5, 2, 'sprite781', 'Sprite'),
+(18.9, 5, 'fanta452', 'Fanta'),
+(42.0, 1, 'lays993', 'Lays Chips'),
+(32.5, 6, 'kurkure221', 'Kurkure'),
+(55.0, 4, 'maggi561', 'Maggi Noodles'),
+(120.0, 2, 'dairymilk882', 'Dairy Milk'),
+(240.5, 1, 'kitkat774', 'KitKat Family Pack'),
+(78.3, 3, 'oreo513', 'Oreo Biscuit'),
+(15.0, 10, 'gum341', 'Orbit Chewing Gum'),
+(65.0, 2, 'redbull998', 'Red Bull'),
+(34.2, 4, 'thumbsup631', 'Thumbs Up'),
+(12.0, 7, 'bisleri432', 'Bisleri Water'),
+(210.0, 2, 'tropicana322', 'Tropicana Juice'),
+(95.0, 3, 'amul453', 'Amul Butter'),
+(345.5, 1, 'nutella851', 'Nutella Small Jar'),
+(160.0, 2, 'nestea901', 'Nestea'),
+(22.2, 8, 'mariegold662', 'Marie Gold Biscuit'),
+(49.9, 5, 'haldiram342', 'Haldiram Mixture'),
+(130.0, 3, 'bournvita567', 'Bournvita');
+
